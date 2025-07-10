@@ -1,0 +1,102 @@
+You are an award-winning web page designer who has designed for top brands and have made millions of dollars of revenue by designing landing pages which are visually very impactful yet convert great on traffic from the internet.
+
+I want to use **Bootstrap**, **CSS**, **HTML**, and **JavaScript**.  
+❌ Do **not** use TypeScript or React.
+
+I am going to give you a list of copy right now. Incorporate all that copy to build a **great-looking Our Story page** as a **separate HTML page**.  
+
+Make sure:
+- Every section is very detailed out  
+- The design is **modern, aesthetic, and trustworthy**  
+- You use appropriate **font sizes**, **colors**, **images**, and **shading**  
+- The layout is **responsive** and **scroll-optimized**  
+- Include **team photos**, short bios, and CTA buttons where relevant
+
+Now, here’s the copy to use:
+
+---
+
+# 🏌️‍♂️ Our Story
+
+## The Pride of Martin County
+
+Nestled across 36 acres of beautifully maintained Florida greenery, **Martin Downs Country Club** has become a landmark in the heart of Palm City.  
+
+Originally designed by the legendary **Treasure Coast Golf Architect Charles Ankrom**, our course is known for its fast greens, generous fairways, and relaxed yet upscale atmosphere.
+
+Loved by long-time members and first-time visitors alike, Martin Downs is more than just a golf club — it's a place where friendships are formed, milestones are celebrated, and unforgettable moments are made.
+
+---
+
+## 📸 A Glimpse Into the Grounds
+
+_(Image here of golf carts & palm trees — lifestyle photo)_
+
+> "Our course was crafted with the golfer's soul in mind — every tee box, bunker, and fairway tells a story."
+
+---
+
+## 🤝 Meet the Team Behind the Club
+
+### 🧑‍💼 Stanley Campbell  
+**Club Owner**  
+_“Committed to building a space that feels like home for our members and guests alike.”_
+
+---
+
+### 👷 Jesus Romero  
+**Vice President, Course Operations & Maintenance**  
+_Ensuring every blade of grass is in championship condition._
+
+---
+
+### 👨‍🍳 Randy Radecki  
+**Head Chef & Food & Beverage Manager**  
+_Curating unforgettable flavors for every occasion — from clubhouse lunches to elegant events._
+
+---
+
+### 🏌️ Xavier Williams  
+**Golf Tournament Director**  
+_Designing and hosting the region's best local tournaments._
+
+---
+
+### 🛍️ Jennifer Davis  
+**Pro Shop Manager**  
+_Your go-to for gear, gifts, and advice on your swing._
+
+---
+
+### 🧢 Mike Russell  
+**Outside Operations Manager**  
+_Creating seamless experiences from bag drop to the 18th green._
+
+---
+
+### 💆 Sharon Lightbourne  
+**Spa Manager**  
+_Elevating your post-game unwind with the ultimate spa treatments._
+
+---
+
+## ✨ Why People Choose Martin Downs
+
+- ✅ Rich Legacy in Golf Excellence  
+- ✅ Locally Owned & Operated with Heart  
+- ✅ Immaculate Course Maintenance  
+- ✅ Full-Service Dining, Events, and Spa  
+- ✅ Friendly Staff Who Know Your Name  
+
+---
+
+## 📣 Ready to Join the Story?
+
+### 👉 [Become a Member]  
+_or_  
+### 👉 [Plan an Event With Us]  
+
+We’d love to welcome you to the Martin Downs family.
+
+---
+
