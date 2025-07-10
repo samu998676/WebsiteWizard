@@ -92,6 +92,25 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 });
 
+// ===== HISTORY CARD HOVER EFFECTS =====
+document.addEventListener('DOMContentLoaded', function() {
+    const historyCards = document.querySelectorAll('.history-card');
+    
+    historyCards.forEach(card => {
+        card.addEventListener('mouseenter', function() {
+            const icon = this.querySelector('.history-icon');
+            icon.style.transform = 'scale(1.1) rotate(5deg)';
+            this.style.transform = 'translateY(-10px)';
+        });
+        
+        card.addEventListener('mouseleave', function() {
+            const icon = this.querySelector('.history-icon');
+            icon.style.transform = 'scale(1) rotate(0deg)';
+            this.style.transform = 'translateY(0)';
+        });
+    });
+});
+
 // ===== GALLERY LIGHTBOX EFFECT =====
 document.addEventListener('DOMContentLoaded', function() {
     const galleryItems = document.querySelectorAll('.gallery-item');
