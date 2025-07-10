@@ -8,6 +8,18 @@ app.secret_key = os.environ.get("SESSION_SECRET", "dev-secret-key")
 def index():
     return send_from_directory('.', 'index.html')
 
+@app.route('/chippers')
+def chippers():
+    return send_from_directory('.', 'chippers.html')
+
+@app.route('/catering')
+def catering():
+    return send_from_directory('.', 'catering.html')
+
+@app.route('/bistro-on-green')
+def bistro():
+    return send_from_directory('.', 'bistro-on-green.html')
+
 @app.route('/assets/<path:filename>')
 def assets(filename):
     return send_from_directory('assets', filename)
