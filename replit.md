@@ -8,6 +8,12 @@ This is a static website for Martin Downs Country Club, built as a simple Flask 
 
 Preferred communication style: Simple, everyday language.
 
+## Recent Changes
+
+- **July 14, 2025**: Updated hero section background image from basic green to professional golf course image from Unsplash for better visual appeal across all pages
+- **July 14, 2025**: Fixed styling issues with dining pages (Chippers, Catering, Bistro on Green) to ensure consistent display with main page
+- **July 14, 2025**: Added comprehensive menu content and South Florida cuisine information to all dining pages
+
 ## System Architecture
 
 ### Frontend Architecture
